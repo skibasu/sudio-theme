@@ -66,3 +66,10 @@ The preview is a development reference, with no WordPress page, CMS content, nav
 - `npm start` launched Vite and Sass together. Touching the SCSS source triggered automatic recompilation. The development preview rendered the expected font, body line height and background without console errors.
 - `package-lock.json` and dependency versions are unchanged.
 - This verification covers the foundation preview and asset pipeline, not the implementation of the five full page designs.
+
+
+## Text structure and spacing
+
+- Do not use hardcoded `<br>` tags in components or templates to separate text, content blocks or interface elements, or to force heading wraps.
+- Use semantic elements and layout/spacing utilities (for example, paragraphs, flex/grid, gap, margin and padding). Let text wrap naturally according to its available width.
+- Preserve `<br>` elements originating from WYSIWYG content. This exception does not permit adding breaks in component markup or injecting them into plain-text fields.
