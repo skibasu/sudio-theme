@@ -1,0 +1,13 @@
+@layer theme, base, components, utilities;
+
+// Preserve existing Flynt components below Tailwind utilities.
+@layer components {
+  @import
+    'styles/reset',
+    'styles/variables',
+    'styles/fonts',
+    'styles/base';
+
+  // stylelint-disable-next-line scss/load-no-partial-leading-underscore, scss/at-import-partial-extension-disallowed-list
+  @import '../Components/**/_style.scss';
+}

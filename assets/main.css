@@ -1,0 +1,14 @@
+@import "tailwindcss" source(none);
+
+@source "../Components";
+@source "../templates";
+@source "../inc";
+@source "../*.php";
+@source "./scripts";
+@source "./main.js";
+
+@layer base {
+  flynt-component {
+    display: block;
+  }
+}

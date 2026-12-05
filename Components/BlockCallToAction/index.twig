@@ -1,0 +1,22 @@
+{% set tones = {
+  light: 'bg-white text-slate-950',
+  dark: 'bg-slate-950 text-white'
+} %}
+{% set selectedTone = tone|default('light') %}
+<flynt-component name="BlockCallToAction" class="block px-6 py-16 sm:py-24 {{ tones[selectedTone]|default(tones.light)|e('html_attr') }}">
+  <section class="mx-auto max-w-3xl text-center">
+    {% if heading %}
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">{{ heading|e }}</h2>
+    {% endif %}
+    {% if description %}
+      <p class="mt-6 whitespace-pre-line text-lg leading-8">{{ description|e }}</p>
+    {% endif %}
+    {% if link.url and link.title %}
+      <a
+        class="mt-8 inline-flex min-h-11 items-center justify-center rounded-lg border-2 border-current px-6 py-3 font-semibold underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current"
+        href="{{ link.url|e('esc_url') }}"
+        {% if link.target == '_blank' %}target="_blank" rel="noopener noreferrer"{% endif %}
+      >{{ link.title|e }}</a>
+    {% endif %}
+  </section>
+</flynt-component>
