@@ -1,6 +1,10 @@
 @import "tailwindcss" source(none);
+@import "./styles/tokens.css";
+@import "./styles/rethink-sans.css";
+@import "../.cache/sudio-design-system.css";
 
 @source "../Components";
+@source "../docs/design-system.html";
 @source "../templates";
 @source "../inc";
 @source "../*.php";

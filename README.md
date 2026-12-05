@@ -2,6 +2,8 @@
 
 Custom WordPress theme for Sudio, based on Flynt.
 
+See [the Sudio design system](docs/design-system.md) for styling conventions and the local preview.
+
 The upstream documentation and license are preserved below.
 
 ![Flynt – WordPress Starter Theme for Developers](.github/assets/banner.svg 'Flynt – WordPress Starter Theme for Developers')
