@@ -10,6 +10,7 @@ const wordpressHost = 'http://sudio.local'
 
 const dest = './dist'
 const entries = [
+  './docs/design-system.html',
   './assets/admin.js',
   './assets/admin.scss',
   './assets/main.js',

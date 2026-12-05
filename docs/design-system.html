@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system Sudio</title>
+  <link rel="stylesheet" href="../assets/main.scss">
+  <link rel="stylesheet" href="../assets/main.css">
+</head>
+<body>
+  <main class="sudio-container py-10 md:py-12">
+    <div class="mx-auto flex max-w-sudio flex-col gap-16 md:gap-20">
+      <header class="flex flex-col gap-3">
+        <h1 class="m-0">Design system Sudio</h1>
+        <p class="m-0 text-lead text-muted">Tailwind CSS v4 · wspólne style dla pięciu ekranów</p>
+      </header>
+      <section aria-labelledby="colors" class="flex flex-col gap-6">
+        <h2 id="colors" class="m-0">Kolory</h2>
+        <p class="m-0 text-small text-muted">Morski, stal, bursztyn i piasek tworzą paletę oferty.</p>
+        <div class="grid grid-cols-2 gap-4 md:grid-cols-4 lg:grid-cols-6">
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-ink" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/ink</p>
+            <p class="m-0 text-small text-muted">#0B1E2D</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-muted" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/muted</p>
+            <p class="m-0 text-small text-muted">#374956</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-placeholder" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/placeholder</p>
+            <p class="m-0 text-small text-muted">#52636E</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-ink-inverse" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/ink-inverse</p>
+            <p class="m-0 text-small text-muted">#FFFFFF</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-canvas" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/canvas</p>
+            <p class="m-0 text-small text-muted">#F7F4EE</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-surface" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/surface</p>
+            <p class="m-0 text-small text-muted">#FFFFFF</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-line" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/line</p>
+            <p class="m-0 text-small text-muted">#87969F</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-border-strong" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/border-strong</p>
+            <p class="m-0 text-small text-muted">#0B1E2D</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-action" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/action</p>
+            <p class="m-0 text-small text-muted">#142C3E</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-action-hover" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/action-hover</p>
+            <p class="m-0 text-small text-muted">#23465E</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-action-pressed" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/action-pressed</p>
+            <p class="m-0 text-small text-muted">#091824</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-outline-hover" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/outline-hover</p>
+            <p class="m-0 text-small text-muted">#E6EEF2</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-outline-pressed" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/outline-pressed</p>
+            <p class="m-0 text-small text-muted">#D5E4EB</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-focus" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/focus</p>
+            <p class="m-0 text-small text-muted">#155C90</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-disabled" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/disabled</p>
+            <p class="m-0 text-small text-muted">#E3E9EC</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-disabled-text" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/disabled-text</p>
+            <p class="m-0 text-small text-muted">#576773</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-danger" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/danger</p>
+            <p class="m-0 text-small text-muted">#A82D32</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-danger-surface" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/danger-surface</p>
+            <p class="m-0 text-small text-muted">#FCF0EF</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-petrol" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/petrol</p>
+            <p class="m-0 text-small text-muted">#205357</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-steel" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/steel</p>
+            <p class="m-0 text-small text-muted">#DDE7EB</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-amber" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/amber</p>
+            <p class="m-0 text-small text-muted">#825321</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-sand" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/sand</p>
+            <p class="m-0 text-small text-muted">#E8DBCA</p>
+          </div>
+          <div class="m-0 flex flex-col gap-1">
+            <div class="h-12 rounded-control border border-line bg-gold" aria-hidden="true"></div>
+            <p class="m-0 text-label">color/gold</p>
+            <p class="m-0 text-small text-muted">#A87136</p>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="typography" class="flex flex-col gap-6">
+        <h2 id="typography" class="m-0">Typografia · Rethink Sans</h2>
+        <p class="m-0 text-small text-muted">Jeden styl na daną rolę treści. Na telefonie zmniejszają się główne nagłówki.</p>
+        <div class="flex flex-col">
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-heading</p><p class="m-0 text-small text-muted">52/58 px · 500</p></div>
+            <p class="m-0 break-words text-heading">Dobrze zaprojektowane.</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-heading-mobile</p><p class="m-0 text-small text-muted">36/42 px · 500</p></div>
+            <p class="m-0 break-words text-heading-mobile">Jak wygląda współpraca?</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-section</p><p class="m-0 text-small text-muted">40/48 px · 500</p></div>
+            <p class="m-0 break-words text-section">Wybrane realizacje</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-section-mobile</p><p class="m-0 text-small text-muted">28/36 px · 500</p></div>
+            <p class="m-0 break-words text-section-mobile">Ostatnie projekty</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-card</p><p class="m-0 text-small text-muted">28/36 px · 500</p></div>
+            <p class="m-0 break-words text-card">Formularz kontaktowy</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-lead</p><p class="m-0 text-small text-muted">20/30 px · 400</p></div>
+            <p class="m-0 break-words text-lead">Projektuję i wdrażam strony i aplikacje internetowe.</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-body</p><p class="m-0 text-small text-muted">18/28 px · 400</p></div>
+            <p class="m-0 break-words text-body">Strona dla pracowni tworzącej drewniane akcesoria.</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-small</p><p class="m-0 text-small text-muted">14/20 px · 400</p></div>
+            <p class="m-0 break-words text-small">Dane przykładowe do uzupełnienia.</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-eyebrow</p><p class="m-0 text-small text-muted">16/24 px · 500</p></div>
+            <p class="m-0 break-words text-eyebrow">O mnie</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-label</p><p class="m-0 text-small text-muted">14/20 px · 500</p></div>
+            <p class="m-0 break-words text-label">Twój adres e-mail</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-control</p><p class="m-0 text-small text-muted">16/24 px · 500</p></div>
+            <p class="m-0 break-words text-control">Porozmawiajmy</p>
+          </div>
+          <div class="m-0 grid grid-cols-1 gap-3 border-b border-line/30 py-4 md:grid-cols-[16rem_minmax(0,1fr)]">
+            <div><p class="m-0 text-label">text-value</p><p class="m-0 text-small text-muted">16/24 px · 400</p></div>
+            <p class="m-0 break-words text-value">Opisz swój projekt</p>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="measures" class="flex flex-col gap-6">
+        <h2 id="measures" class="m-0">Układ i miary</h2>
+        <p class="m-0 text-small text-muted">Bazowy krok 4 px · Desktop 1440 px · Mobile 390 px w makiecie</p>
+        <dl class="m-0 grid gap-6 md:grid-cols-2">
+          <div><dt class="text-label">Kontener treści</dt><dd class="m-0 text-small text-muted">max-w-sudio · 1360 px</dd></div>
+          <div><dt class="text-label">Odstęp nagłówek–treść</dt><dd class="m-0 text-small text-muted">gap-header-gap · 40 px</dd></div>
+          <div><dt class="text-label">Margines ekranu</dt><dd class="m-0 text-small text-muted">px-5 · desktop px-10</dd></div>
+          <div><dt class="text-label">Zmiana nagłówka na desktopowy</dt><dd class="m-0 text-small text-muted">md: · 48rem / 768 px</dd></div>
+          <div><dt class="text-label">Obszar interakcji</dt><dd class="m-0 text-small text-muted">h-control · 44 px</dd></div>
+          <div><dt class="text-label">Promień pól i przycisków</dt><dd class="m-0 text-small text-muted">rounded-control · 8 px</dd></div>
+          <div><dt class="text-label">Promień paneli</dt><dd class="m-0 text-small text-muted">rounded-panel · 20 px</dd></div>
+          <div><dt class="text-label">Pole tekstowe wielowierszowe</dt><dd class="m-0 text-small text-muted">h-textarea · 104 px</dd></div>
+        </dl>
+        <div class="m-0 flex flex-col gap-header-gap rounded-panel border border-line bg-surface p-6">
+          <div class="h-control rounded-control bg-steel"></div>
+          <div class="h-textarea rounded-control bg-sand"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

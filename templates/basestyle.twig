@@ -190,25 +190,31 @@
       <p>Placing form elements on a page should just work without having to apply extra classes or custom wrapping elements. However, a <strong>&lt;fieldset&gt;</strong> element provides a nice opportunity to group multiple form elements.</p>
       {% block blockInputs %}
         {% set form_id = function('wp_generate_uuid4') %}
-        <fieldset>
-          <label for="textInput-{{ form_id }}">Text Input</label><br>
-          <input id="textInput-{{ form_id }}" type="text" name="text" size="30" placeholder="Placeholder">
-          <br><br>
-          <label for="textInput-{{ form_id }}-2">Text Input Disabled</label><br>
-          <input id="textInput-{{ form_id }}-2" type="text" name="text" size="30" placeholder="Placeholder" disabled>
-          <br><br>
-          <label for="textInput-{{ form_id }}-3">Text Input Filled Invalid</label><br>
-          <input id="textInput-{{ form_id }}-3" type="text" name="text" size="30" placeholder="Placeholder" pattern="[0-9]*" value="Only Numbers are valid"><br>
-          <br>
-          <label for="textarea-{{ form_id }}">Your message</label><br>
-          <textarea id="textarea-{{ form_id }}" placeholder="Placeholder"></textarea>
-          <br><br>
-          <label class="visuallyHidden" for="selectInput-{{ form_id }}">Select Input</label>
-          <select id="selectInput-{{ form_id }}" name="select">
-            <option value="select-value-{{ form_id }}-1">Select Option #1</option>
-            <option value="select-value-{{ form_id }}-2">Select Option #2</option>
-            <option value="select-value-{{ form_id }}-3">Select Option #3</option>
-          </select>
+        <fieldset class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="textInput-{{ form_id }}">Text Input</label>
+            <input id="textInput-{{ form_id }}" type="text" name="text" size="30" placeholder="Placeholder">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="textInput-{{ form_id }}-2">Text Input Disabled</label>
+            <input id="textInput-{{ form_id }}-2" type="text" name="text" size="30" placeholder="Placeholder" disabled>
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="textInput-{{ form_id }}-3">Text Input Filled Invalid</label>
+            <input id="textInput-{{ form_id }}-3" type="text" name="text" size="30" placeholder="Placeholder" pattern="[0-9]*" value="Only Numbers are valid">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="textarea-{{ form_id }}">Your message</label>
+            <textarea id="textarea-{{ form_id }}" placeholder="Placeholder"></textarea>
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="visuallyHidden" for="selectInput-{{ form_id }}">Select Input</label>
+            <select id="selectInput-{{ form_id }}" name="select">
+              <option value="select-value-{{ form_id }}-1">Select Option #1</option>
+              <option value="select-value-{{ form_id }}-2">Select Option #2</option>
+              <option value="select-value-{{ form_id }}-3">Select Option #3</option>
+            </select>
+          </div>
         </fieldset>
 
         <p>The user agent stylesheet typically has a very weird <b>&lt;fieldset&gt;</b> and <b>&lt;legend&gt;</b> styling. But hey: why not customize it to our needs?!</p>
@@ -243,11 +249,11 @@
       <p>To ensure a consistent appearance across all components, it is important to use helper classes for specific tasks.</p>
       <p>Keep in mind: <strong>A&nbsp;helper class should do one job and does it well.</strong></p>
       <ul>
-        <li><code>.componentSpacing</code><br>Ensures consistent component top and bottom spacing.</li>
-        <li><code>.container</code><br>Ensures consistent left and right padding and website max width.</li>
-        <li><code>.groupContainer</code><br>Ensures consistent spacing between elements inside the container.</li>
-        <li><code>.scrollableTableWrapper</code><br>Wrapping a table with a container element with this class makes the table scrollable on smaller screen sizes.</li>
-        <li><code>.visuallyHidden</code><br>Visually hides text in a way that screen readers will still read it.</li>
+        <li><code>.componentSpacing</code><span class="block">Ensures consistent component top and bottom spacing.</span></li>
+        <li><code>.container</code><span class="block">Ensures consistent left and right padding and website max width.</span></li>
+        <li><code>.groupContainer</code><span class="block">Ensures consistent spacing between elements inside the container.</span></li>
+        <li><code>.scrollableTableWrapper</code><span class="block">Wrapping a table with a container element with this class makes the table scrollable on smaller screen sizes.</span></li>
+        <li><code>.visuallyHidden</code><span class="block">Visually hides text in a way that screen readers will still read it.</span></li>
       </ul>
       {% block blockBoxHelpers %}
         <div class="boxBorder boxPadding">

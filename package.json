@@ -7,12 +7,12 @@
   "scripts": {
     "checkVersion": "check-node-version --package -p",
     "start": "run-s --silent dev",
-    "dev": "run-s --silent checkVersion clean serve",
+    "dev": "run-s --silent checkVersion clean styles:generate dev:serve",
     "clean": "rimraf ./dist && mkdirp ./dist",
     "serve": "vite dev",
-    "watch": "vite build -w",
+    "watch": "run-s --silent styles:generate watch:all",
     "build": "run-s --silent checkVersion lint build:production",
-    "build:production": "cross-env NODE_ENV=production vite build",
+    "build:production": "run-s --silent styles:generate build:vite",
     "lint": "run-p --silent lint:scripts lint:styles lint:php",
     "lint:scripts": "cross-env standard",
     "lint:styles": "run-s --silent lint:scss lint:css",
@@ -28,7 +28,13 @@
     "replaceVersion:js": "cross-env npx --yes replace-in-files-cli --string='%%NEXT_VERSION%%' --replacement=$npm_package_version './**/*.js' '!./dist/**/*' '!./node_modules/**/*'",
     "replaceVersion:php": "cross-env npx --yes replace-in-files-cli --string='%%NEXT_VERSION%%' --replacement=$npm_package_version './**/*.php' '!./dist/**/*' '!./node_modules/**/*' '!./vendor/**/*'",
     "lint:scss": "stylelint '**/*.scss'",
-    "lint:css": "stylelint 'assets/**/*.css' --config .stylelintrc-css.json"
+    "lint:css": "stylelint 'assets/**/*.css' --config .stylelintrc-css.json",
+    "dev:serve": "run-p --silent styles:watch serve",
+    "styles:generate": "sass --no-source-map assets/styles/design-system.scss .cache/sudio-design-system.css",
+    "styles:watch": "sass --watch --no-source-map assets/styles/design-system.scss:.cache/sudio-design-system.css",
+    "build:vite": "cross-env NODE_ENV=production vite build",
+    "watch:all": "run-p --silent styles:watch watch:vite",
+    "watch:vite": "vite build -w"
   },
   "dependencies": {
     "body-scroll-lock": "^3.1.5",
@@ -76,7 +82,19 @@
     ],
     "rules": {
       "at-rule-no-unknown": null,
-      "scss/at-rule-no-unknown": true,
+      "scss/at-rule-no-unknown": [
+        true,
+        {
+          "ignoreAtRules": [
+            "apply",
+            "reference",
+            "theme",
+            "utility",
+            "variant",
+            "custom-variant"
+          ]
+        }
+      ],
       "selector-class-pattern": null,
       "max-nesting-depth": null,
       "selector-max-compound-selectors": 4,

@@ -1,0 +1,60 @@
+// Compiled to CSS before Tailwind resolves @apply in assets/main.css.
+// Import new component SCSS partials here when they use Tailwind utilities.
+@layer components {
+  :root {
+    // Bridge existing Flynt styles to the same Sudio theme values.
+    --color-accent: var(--color-action);
+    --color-background: var(--color-canvas);
+    --color-background-secondary: var(--color-steel);
+    --color-border: var(--color-line);
+    --color-border-secondary: var(--color-border-strong);
+    --color-error: var(--color-danger);
+    --color-text: var(--color-ink);
+    --color-text-muted: var(--color-muted);
+    --font-family-heading: var(--font-sans);
+    --font-family-text: var(--font-sans);
+    --font-size-body: var(--text-body);
+    --font-size-body-small: var(--text-small);
+  }
+
+  body {
+    @apply bg-canvas font-sans text-body text-ink;
+  }
+
+  h1,
+  .h1 {
+    @apply text-heading-mobile;
+
+    @media (min-width: 48rem) {
+      @apply text-heading;
+    }
+  }
+
+  h2,
+  .h2 {
+    @apply text-section-mobile;
+
+    @media (min-width: 48rem) {
+      @apply text-section;
+    }
+  }
+
+  h3,
+  .h3 {
+    @apply text-card;
+  }
+
+  small,
+  figcaption {
+    @apply text-small;
+  }
+
+  // Use with a max-w-sudio inner wrapper to keep gutters outside its width.
+  .sudio-container {
+    @apply px-5;
+
+    @media (min-width: 48rem) {
+      @apply px-10;
+    }
+  }
+}
